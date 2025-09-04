@@ -1,0 +1,19 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning"],
+      "responses": ["Hello!", "Hi there!", "Hey! How can I help?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you", "Goodbye", "Catch you later"],
+      "responses": ["Goodbye!", "See you soon!", "Take care!"]
+    },
+    {
+      "tag": "vaccination",
+      "patterns": ["What is the vaccination schedule?", "When should I get vaccinated?", "Tell me about vaccines"],
+      "responses": ["Vaccination schedules are available at your nearest clinic or government health website."]
+    }
+  ]
+}
